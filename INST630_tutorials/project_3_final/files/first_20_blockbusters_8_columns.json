@@ -1,0 +1,202 @@
+[
+  {
+    "movie_id": 2,
+    "title": "Movie_0002",
+    "year": 1981,
+    "genre": "Sci-Fi",
+    "runtime_min": 128,
+    "budget_usd": 306333628.06,
+    "revenue_usd": 1237478548.98,
+    "rating": 5.3
+  },
+  {
+    "movie_id": 6,
+    "title": "Movie_0006",
+    "year": 1985,
+    "genre": "Adventure",
+    "runtime_min": 137,
+    "budget_usd": 17573804.73,
+    "revenue_usd": 213596355.1,
+    "rating": 6.0
+  },
+  {
+    "movie_id": 10,
+    "title": "Movie_0010",
+    "year": 2012,
+    "genre": "Adventure",
+    "runtime_min": 129,
+    "budget_usd": 124668322.08,
+    "revenue_usd": 661451819.46,
+    "rating": 4.7
+  },
+  {
+    "movie_id": 27,
+    "title": "Movie_0027",
+    "year": 1998,
+    "genre": "Adventure",
+    "runtime_min": 110,
+    "budget_usd": 339470405.97,
+    "revenue_usd": 1193284244.06,
+    "rating": 4.2
+  },
+  {
+    "movie_id": 36,
+    "title": "Movie_0036",
+    "year": 2002,
+    "genre": "Horror",
+    "runtime_min": 90,
+    "budget_usd": 13049866.2,
+    "revenue_usd": 107688663.38,
+    "rating": 7.4
+  },
+  {
+    "movie_id": 40,
+    "title": "Movie_0040",
+    "year": 2014,
+    "genre": "Horror",
+    "runtime_min": 85,
+    "budget_usd": 86180348.44,
+    "revenue_usd": 452789191.28,
+    "rating": 3.0
+  },
+  {
+    "movie_id": 53,
+    "title": "Movie_0053",
+    "year": 1988,
+    "genre": "Horror",
+    "runtime_min": 105,
+    "budget_usd": 17711406.85,
+    "revenue_usd": 109379656.74,
+    "rating": 8.0
+  },
+  {
+    "movie_id": 71,
+    "title": "Movie_0071",
+    "year": 1997,
+    "genre": "Romance",
+    "runtime_min": 114,
+    "budget_usd": 97490050.76,
+    "revenue_usd": 447144649.78,
+    "rating": 5.6
+  },
+  {
+    "movie_id": 98,
+    "title": "Movie_0098",
+    "year": 1999,
+    "genre": "Thriller",
+    "runtime_min": 103,
+    "budget_usd": 31625941.7,
+    "revenue_usd": 296557396.57,
+    "rating": 6.3
+  },
+  {
+    "movie_id": 112,
+    "title": "Movie_0112",
+    "year": 1995,
+    "genre": "Sci-Fi",
+    "runtime_min": 153,
+    "budget_usd": 33907856.96,
+    "revenue_usd": 265789742.4,
+    "rating": 2.0
+  },
+  {
+    "movie_id": 116,
+    "title": "Movie_0116",
+    "year": 2016,
+    "genre": "Animation",
+    "runtime_min": 103,
+    "budget_usd": 19194566.92,
+    "revenue_usd": 139753195.15,
+    "rating": 4.4
+  },
+  {
+    "movie_id": 122,
+    "title": "Movie_0122",
+    "year": 2006,
+    "genre": "Animation",
+    "runtime_min": 97,
+    "budget_usd": 30262441.36,
+    "revenue_usd": 106121515.01,
+    "rating": 5.2
+  },
+  {
+    "movie_id": 124,
+    "title": "Movie_0124",
+    "year": 1983,
+    "genre": "Thriller",
+    "runtime_min": 100,
+    "budget_usd": 109203030.82,
+    "revenue_usd": 330557743.81,
+    "rating": 3.2
+  },
+  {
+    "movie_id": 137,
+    "title": "Movie_0137",
+    "year": 2006,
+    "genre": "Animation",
+    "runtime_min": 87,
+    "budget_usd": 40782251.88,
+    "revenue_usd": 232937129.38,
+    "rating": 6.1
+  },
+  {
+    "movie_id": 142,
+    "title": "Movie_0142",
+    "year": 1996,
+    "genre": "Animation",
+    "runtime_min": 85,
+    "budget_usd": 41879189.7,
+    "revenue_usd": 978883904.49,
+    "rating": 5.0
+  },
+  {
+    "movie_id": 148,
+    "title": "Movie_0148",
+    "year": 1983,
+    "genre": "Adventure",
+    "runtime_min": 133,
+    "budget_usd": 20108247.0,
+    "revenue_usd": 118096616.08,
+    "rating": 7.0
+  },
+  {
+    "movie_id": 149,
+    "title": "Movie_0149",
+    "year": 2014,
+    "genre": "Action",
+    "runtime_min": 146,
+    "budget_usd": 83519198.59,
+    "revenue_usd": 489269459.91,
+    "rating": 7.2
+  },
+  {
+    "movie_id": 150,
+    "title": "Movie_0150",
+    "year": 2000,
+    "genre": "Action",
+    "runtime_min": 148,
+    "budget_usd": 215914289.51,
+    "revenue_usd": 836079788.4,
+    "rating": 5.7
+  },
+  {
+    "movie_id": 156,
+    "title": "Movie_0156",
+    "year": 1984,
+    "genre": "Adventure",
+    "runtime_min": 131,
+    "budget_usd": 18582456.34,
+    "revenue_usd": 231802923.24,
+    "rating": 3.8
+  },
+  {
+    "movie_id": 160,
+    "title": "Movie_0160",
+    "year": 2017,
+    "genre": "Adventure",
+    "runtime_min": 133,
+    "budget_usd": 32781880.74,
+    "revenue_usd": 205628356.7,
+    "rating": 6.5
+  }
+]
