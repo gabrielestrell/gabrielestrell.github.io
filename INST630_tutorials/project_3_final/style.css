@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+#movie-card {
+    flex: 1;
+    text-align: center;
+    padding: 2rem;
+    border: 2px solid black;
+}
+
+#prev,
+#next {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
