@@ -1,53 +1,48 @@
-// 1. Find the card on the page
-const card = document.getElementById("movie-card");
-
-// 2. A place to store the movies once they load
-let movies = [];
-
-let current = 0;
+const slidesContainer = document.getElementById("slides");
 const prevBtn = document.getElementById("prev");
 const nextBtn = document.getElementById("next");
 
-// 3. Load the JSON file
+let slides = [];
+let current = 0;
+
 async function loadMovies() {
     try {
         const response = await fetch("blockbuster_movies_20.json");
-        movies = await response.json();
-        showMovie(current);
+        const movies = await response.json();
+
+        movies.sort((a, b) => a.year - b.year);
+        movies.forEach(addMovieSlide);
     } catch (error) {
-        card.innerHTML = "<p>Could not load the movie data.</p>";
         console.error(error);
+        slidesContainer.insertAdjacentHTML(
+            "beforeend",
+            '<section class="slide"><p>Could not load the movie data.</p></section>'
+        );
     }
+
+    slides = document.querySelectorAll(".slide");
 }
 
-// 4. Put one movie into the card
-function showMovie(index) {
-    const movie = movies[index];
-
-    card.innerHTML = `
+function addMovieSlide(movie) {
+    const slide = document.createElement("section");
+    slide.className = "slide";
+    slide.innerHTML = `
         <h2>${movie.title}</h2>
         <p>${movie.year} | ${movie.genre} | ${movie.runtime_min} min</p>
         <p>Rating: ${movie.rating.toFixed(1)}</p>
         <p>Budget: $${movie.budget_usd.toLocaleString()}</p>
         <p>Revenue: $${movie.revenue_usd.toLocaleString()}</p>
     `;
+    slidesContainer.appendChild(slide);
 }
 
-prevBtn.addEventListener("click", function () {
-    current = current - 1;
-    if (current < 0) {
-        current = movies.length - 1;
-    }
-    showMovie(current);
-});
+function showSlide(index) {
+    slides[current].classList.remove("active");
+    current = (index + slides.length) % slides.length;
+    slides[current].classList.add("active");
+}
 
-nextBtn.addEventListener("click", function () {
-    current = current + 1;
-    if (current >= movies.length) {
-        current = 0;
-    }
-    showMovie(current);
-});
+prevBtn.addEventListener("click", () => showSlide(current - 1));
+nextBtn.addEventListener("click", () => showSlide(current + 1));
 
-// 5. Start
 loadMovies();
