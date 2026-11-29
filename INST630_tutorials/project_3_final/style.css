@@ -3,25 +3,46 @@ body {
     font-family: Arial, sans-serif;
 }
 
-h1 {
-    text-align: center;
-}
-
 .carousel {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    max-width: 900px;
-    margin: 0 auto;
+    max-width: 1000px;
+    margin: 2rem auto;
     padding: 0 1rem;
 }
 
-#movie-card {
+#slides {
     flex: 1;
+}
+
+.slide {
+    display: none;
     text-align: center;
     padding: 2rem;
+    min-height: 20rem;
     border: 2px solid black;
+}
+
+.slide.active {
+    display: block;
+}
+
+.title-slide.active {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.reel {
+    width: 8rem;
+    height: 8rem;
+    border: 2px dashed gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 #prev,
