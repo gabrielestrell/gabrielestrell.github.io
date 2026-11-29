@@ -7,19 +7,34 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <h1>Blockbuster Movies</h1>
+    <main class="carousel">
+        <button id="prev" aria-label="Previous slide">&#10094;</button>
 
-        <div class="carousel">
-            <button id="prev">&#10094;</button>
+        <div id="slides" aria-live="polite">
 
-            <div id="movie-card">
-                <h2>Movie title will go here</h2>
-                <p>Details will go here</p>
-            </div>
+            <!-- Slide 1: title -->
+            <section class="slide title-slide active">
+                <div class="reel" aria-hidden="true">Reel</div>
+                <header>
+                    <h1>Blockbuster Movies</h1>
+                    <p>Your Name</p>
+                    <p>INST630</p>
+                </header>
+                <div class="reel" aria-hidden="true">Reel</div>
+            </section>
 
-            <button id="next">&#10095;</button>
+            <!-- Slide 2: about -->
+            <section class="slide">
+                <h2>About this project</h2>
+                <p>Write your paragraph about the website and the data here.</p>
+            </section>
+
+            <!-- Movie slides get added here by script.js -->
         </div>
 
-        <script src="script.js"></script>
-    </body>
+        <button id="next" aria-label="Next slide">&#10095;</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
 </html>
