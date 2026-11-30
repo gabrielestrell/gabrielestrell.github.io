@@ -39,10 +39,33 @@ body {
 .reel {
     width: 8rem;
     height: 8rem;
-    border: 2px dashed gray;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    animation: spin 8s linear infinite;
+}
+
+.reel-body {
+    fill: #222;
+}
+
+.reel-hole {
+    fill: white;
+}
+
+.reel-hub {
+    fill: white;
+    stroke: #222;
+    stroke-width: 3;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reel {
+        animation: none;
+    }
 }
 
 #prev,
