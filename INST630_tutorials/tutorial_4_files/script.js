@@ -98,7 +98,17 @@ btnYes.addEventListener('click', () => {
 btnNo.addEventListener('click', () => {
 
   // YOUR CODE HERE
+  isGoing = false;
+  isNotGoing = true;
 
+  btnNo.classList.add('active');
+  btnYes.classList.remove('active');
+
+  guestField.classList.add('hidden');
+  confirmation.classList.add('hidden');
+  regret.classList.remove('hidden');
+
+  updateRegret();
 
 });
 
