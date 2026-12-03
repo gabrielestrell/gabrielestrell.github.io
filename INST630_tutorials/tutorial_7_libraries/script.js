@@ -69,6 +69,20 @@ document.querySelector('#draw-bar').addEventListener('click', () => {
   //
   // Then write your sentence:
   // document.querySelector('#bar-summary').textContent = '...';
+  drawChart('#bar-chart', {
+    type: 'bar',
+    data: {
+      labels: priceLabels,
+      datasets: [{ label: 'Restaurants', data: priceNumbers }]
+    },
+    options: {
+      plugins: { title: { display: true, text: 'Number of Restaurants by Price Range' } },
+      scales: {
+        x: { title: { display: true, text: 'Price range' } },
+        y: { title: { display: true, text: 'Number of restaurants' }, beginAtZero: true }
+      }
+    }
+  });
 });
 
 // ============================================
