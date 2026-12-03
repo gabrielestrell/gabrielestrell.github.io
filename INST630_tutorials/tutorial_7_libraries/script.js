@@ -28,7 +28,13 @@ document.querySelector('#make-lists').addEventListener('click', () => {
   // Hint: count into priceCounts with restaurants.forEach, exactly as in Tutorial 6
   // Hint: priceLabels = Object.keys(priceCounts);    gives ['$$', '$$$', ...]
   // Hint: priceNumbers = Object.values(priceCounts); gives [3, 2, ...]
-  priceCounts = restaurants.forEach
+  restaurants.forEach((restaurant) => {
+    const price = restaurant.priceRange;
+    priceCounts[price] = (priceCounts[price] || 0) + 1;
+  });
+
+  priceLabels = Object.keys(priceCounts);
+  priceNumbers = Object.values(priceCounts);
 
   showShape('#lists-output', `labels  = ${toText(priceLabels)}\nnumbers = ${toText(priceNumbers)}`);
   setButton('#draw-bar', true);
