@@ -142,6 +142,7 @@ const updateConfirmation = () => {
 
   // YOUR CODE HERE: set confirmation.textContent using a template literal
   // Example shape: `${getName()} is coming — ${guestLine}`
+  confirmation.textContent = `${getName()} is coming — ${guestLine}`;
 
 };
 
