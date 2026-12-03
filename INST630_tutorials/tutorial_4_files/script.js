@@ -72,7 +72,17 @@ const getGuests = () => Number(guestInput.value);
 btnYes.addEventListener('click', () => {
 
   // YOUR CODE HERE
-  
+  isGoing = true;
+  isNotGoing = false;
+
+  btnYes.classList.add('active');
+  btnNo.classList.remove('active');
+
+  guestField.classList.remove('hidden');
+  confirmation.classList.remove('hidden');
+  regret.classList.add('hidden');
+
+  updateConfirmation();
 
 
 });
