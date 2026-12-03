@@ -83,6 +83,9 @@ document.querySelector('#draw-bar').addEventListener('click', () => {
       }
     }
   });
+
+  document.querySelector('#bar-summary').textContent =
+    'The bar chart shows that $$ is the most popular with 3 restaurants, $ and $$$ both have 2 restaurants each, and $$$$ has only 1 restaurant.';
 });
 
 // ============================================
