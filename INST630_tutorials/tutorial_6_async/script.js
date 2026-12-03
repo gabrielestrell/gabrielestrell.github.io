@@ -59,15 +59,16 @@ document.querySelector('#load-then').addEventListener('click', () => {
   //   });
   const fetchRest = fetch("restaurants.json")
 
-  fetchRest
-  .then((response) => response.json())
-  .then((data) => {
-    restaurants = data;
-    log(`The callback got ${restaurants.length} restaurants.`);
-  })
+  fetch('./restaurants.json')
+    .then((response) => response.json())
+    .then((data) => {
+      restaurants = data;
+      log('#log-then', `The callback got ${restaurants.length} restaurants.`);
+      setCountButton(true);
+    });
 
 
-  //log('#log-then', 'This line comes after fetch() in the code');
+  log('#log-then', 'This line comes after fetch() in the code');
 });
 
 // ============================================
@@ -101,6 +102,22 @@ document.querySelector('#load-await').addEventListener('click', async () => {
       
   //  }
   //}
+  showStatus('loading', 'Loading restaurants...');
+
+  try {
+    const response = await fetch('./restaurants.json');
+    if (!response.ok) {
+      throw new Error(`HTTP error: ${response.status}`);
+    }
+    const data = await response.json();
+
+    restaurants = data;
+    showStatus('success', `Loaded ${restaurants.length} restaurants`);
+    setCountButton(true);
+  } catch (error) {
+    console.error(error);
+    showStatus('error', 'Sorry, we could not load the restaurants. Please try again.');
+  }
 
 });
 
@@ -118,6 +135,9 @@ document.querySelector('#count-by-price').addEventListener('click', () => {
   // Hint: restaurants.forEach((restaurant) => {
   //   counts[restaurant.priceRange] = (counts[restaurant.priceRange] || 0) + 1;
   // });
+  restaurants.forEach((restaurant) => {
+    counts[restaurant.priceRange] = (counts[restaurant.priceRange] || 0) + 1;
+  });
 
   showCountTable('#count-output', counts);
 });

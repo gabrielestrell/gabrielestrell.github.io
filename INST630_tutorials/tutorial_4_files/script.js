@@ -146,6 +146,10 @@ const updateConfirmation = () => {
 
 };
 
+const updateRegret = () => {
+  regret.textContent = `${getName()} can't make it. We'll miss you!`;
+};
+
 
 // ── 6. TASK 5: live updates ──────────────────────────────────
 //
