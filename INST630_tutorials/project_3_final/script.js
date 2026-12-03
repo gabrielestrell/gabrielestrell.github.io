@@ -25,13 +25,25 @@ async function loadMovies() {
 
 function addMovieSlide(movie) {
     const slide = document.createElement("section");
-    slide.className = "slide";
+    slide.className = "slide movie-slide";
+
+    const poster = movie.poster
+        ? `<img class="poster" src="${movie.poster}" alt="Poster for ${movie.title}">`
+        : `<div class="poster poster-placeholder" aria-hidden="true">Poster coming soon</div>`;
+
     slide.innerHTML = `
         <h2>${movie.title}</h2>
-        <p>${movie.year} | ${movie.genre} | ${movie.runtime_min} min</p>
-        <p>Rating: ${movie.rating.toFixed(1)}</p>
-        <p>Budget: $${movie.budget_usd.toLocaleString()}</p>
-        <p>Revenue: $${movie.revenue_usd.toLocaleString()}</p>
+        <div class="movie-body">
+            ${poster}
+            <dl class="info">
+                <div><dt>Year</dt><dd>${movie.year}</dd></div>
+                <div><dt>Genre</dt><dd>${movie.genre}</dd></div>
+                <div><dt>Runtime</dt><dd>${movie.runtime_min} min</dd></div>
+                <div><dt>Rating</dt><dd>${movie.rating.toFixed(1)} / 10</dd></div>
+                <div><dt>Budget</dt><dd>$${movie.budget_usd.toLocaleString()}</dd></div>
+                <div><dt>Revenue</dt><dd>$${movie.revenue_usd.toLocaleString()}</dd></div>
+            </dl>
+        </div>
     `;
     slidesContainer.appendChild(slide);
 }
