@@ -17,7 +17,8 @@
     "runtime_min": 116,
     "budget_usd": 19000000,
     "revenue_usd": 391800000,
-    "rating": 8.5
+    "rating": 8.5,
+    "poster": "images/back-to-the-future.webp"
   },
   {
     "movie_id": 3,
@@ -27,7 +28,8 @@
     "runtime_min": 143,
     "budget_usd": 220000000,
     "revenue_usd": 1520000000,
-    "rating": 8.0
+    "rating": 8.0,
+    "poster": "images/the-avengers.webp"
   },
   {
     "movie_id": 4,
