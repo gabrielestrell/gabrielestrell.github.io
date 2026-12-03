@@ -131,7 +131,14 @@ const updateConfirmation = () => {
   const guests = getGuests();
 
   // YOUR CODE HERE: build guestLine based on guests value
-
+  let guestLine;
+  if (guests === 0) {
+    guestLine = 'flying solo.';
+  } else if (guests === 1) {
+    guestLine = 'bringing 1 guest.';
+  } else {
+    guestLine = `bringing ${guests} guests.`;
+  }
 
   // YOUR CODE HERE: set confirmation.textContent using a template literal
   // Example shape: `${getName()} is coming — ${guestLine}`
