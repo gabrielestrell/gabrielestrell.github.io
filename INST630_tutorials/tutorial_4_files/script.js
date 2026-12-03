@@ -158,14 +158,20 @@ const updateConfirmation = () => {
 nameInput.addEventListener('input', () => {
 
   // YOUR CODE HERE
-
+  if (isGoing) {
+    updateConfirmation();
+  } else if (isNotGoing) {
+    updateRegret();
+  }
 
 });
 
 guestInput.addEventListener('input', () => {
 
   // YOUR CODE HERE
-
+  if (isGoing) {
+    updateConfirmation();
+  }
 
 });
 
