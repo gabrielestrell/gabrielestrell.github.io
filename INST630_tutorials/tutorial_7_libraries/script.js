@@ -129,6 +129,36 @@ document.querySelector('#draw-scatter').addEventListener('click', () => {
   //       data: { datasets: [{ label: 'Restaurants', data: points }] }
   //       (a scatter chart has no labels list: each point carries its own x and y)
   // Hint: and write a sentence into #scatter-summary
+  const points = restaurants.map((restaurant) => {
+    return { x: restaurant.priceRange.length, y: restaurant.rating };
+  });
+
+  showShape('#points-output', `points = ${toText(points)}`);
+
+  drawChart('#scatter-chart', {
+    type: 'scatter',
+    data: {
+      datasets: [{ label: 'Restaurants', data: points }]
+    },
+    options: {
+  plugins: { title: { display: true, text: 'Rating vs. Price Range' } },
+  scales: {
+    x: {
+      title: { display: true, text: 'Price range' },
+      min: 0,
+      max: 5,
+      ticks: {
+        stepSize: 1,
+        callback: (value) => (value >= 1 && value <= 4 ? '$'.repeat(value) : '')
+      }
+    },
+    y: { title: { display: true, text: 'Rating' } }
+  }
+}
+  });
+
+  document.querySelector('#scatter-summary').textContent =
+    'The scatter chart shows 8 restaurants where ratings run from 4.0 to 4.8 and the restaurant prices range from $ to $$$$.';
 });
 
 // ============================================
