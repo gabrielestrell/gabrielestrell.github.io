@@ -7,7 +7,8 @@
     "runtime_min": 115,
     "budget_usd": 20000000,
     "revenue_usd": 389900000,
-    "rating": 8.4
+    "rating": 8.4,
+    "poster": "images/raiders-of-the-lost-ark.webp"
   },
   {
     "movie_id": 2,
@@ -39,7 +40,8 @@
     "runtime_min": 150,
     "budget_usd": 140000000,
     "revenue_usd": 553700000,
-    "rating": 6.7
+    "rating": 6.7,
+    "poster": "images/armageddon.webp"
   },
   {
     "movie_id": 5,
@@ -49,7 +51,8 @@
     "runtime_min": 179,
     "budget_usd": 94000000,
     "revenue_usd": 945100000,
-    "rating": 8.8
+    "rating": 8.8,
+    "poster": "images/the-lord-of-the-rings-the-two-towers.webp"
   },
   {
     "movie_id": 6,
@@ -59,7 +62,8 @@
     "runtime_min": 165,
     "budget_usd": 210000000,
     "revenue_usd": 1105000000,
-    "rating": 5.6
+    "rating": 5.6,
+    "poster": "images/transformers-age-of-extinction.webp"
   },
   {
     "movie_id": 7,
@@ -69,7 +73,8 @@
     "runtime_min": 134,
     "budget_usd": 25000000,
     "revenue_usd": 354800000,
-    "rating": 8.0
+    "rating": 8.0,
+    "poster": "images/rain-man.webp"
   },
   {
     "movie_id": 8,
@@ -79,7 +84,8 @@
     "runtime_min": 194,
     "budget_usd": 200000000,
     "revenue_usd": 2264000000,
-    "rating": 8.0
+    "rating": 8.0,
+    "poster": "images/titanic.webp"
   },
   {
     "movie_id": 9,
@@ -89,7 +95,8 @@
     "runtime_min": 107,
     "budget_usd": 40000000,
     "revenue_usd": 672800000,
-    "rating": 8.2
+    "rating": 8.2,
+    "poster": "images/the-sixth-sense.webp"
   },
   {
     "movie_id": 10,
@@ -99,7 +106,8 @@
     "runtime_min": 128,
     "budget_usd": 90000000,
     "revenue_usd": 366000000,
-    "rating": 7.6
+    "rating": 7.6,
+    "poster": "images/die-hard-with-a-vengeance.webp"
   },
   {
     "movie_id": 11,
@@ -109,7 +117,8 @@
     "runtime_min": 147,
     "budget_usd": 250000000,
     "revenue_usd": 1155000000,
-    "rating": 7.8
+    "rating": 7.8,
+    "poster": "images/captain-america-civil-war.webp"
   },
   {
     "movie_id": 12,
@@ -119,7 +128,8 @@
     "runtime_min": 150,
     "budget_usd": 225000000,
     "revenue_usd": 1066000000,
-    "rating": 7.4
+    "rating": 7.4,
+    "poster": "images/pirates-of-the-caribbean-dead-mans-chest.webp"
   },
   {
     "movie_id": 13,
@@ -129,7 +139,8 @@
     "runtime_min": 132,
     "budget_usd": 32500000,
     "revenue_usd": 252600000,
-    "rating": 8.3
+    "rating": 8.3,
+    "poster": "images/return-of-the-jedi.webp"
   },
   {
     "movie_id": 14,
@@ -139,7 +150,8 @@
     "runtime_min": 149,
     "budget_usd": 125000000,
     "revenue_usd": 760000000,
-    "rating": 6.7
+    "rating": 6.7,
+    "poster": "images/the-da-vinci-code.webp"
   },
   {
     "movie_id": 15,
@@ -149,7 +161,8 @@
     "runtime_min": 145,
     "budget_usd": 75000000,
     "revenue_usd": 817400000,
-    "rating": 7.0
+    "rating": 7.0,
+    "poster": "images/independence-day.webp"
   },
   {
     "movie_id": 16,
@@ -159,7 +172,8 @@
     "runtime_min": 132,
     "budget_usd": 8000000,
     "revenue_usd": 108000000,
-    "rating": 7.4
+    "rating": 7.4,
+    "poster": "images/terms-of-endearment.webp"
   },
   {
     "movie_id": 17,
@@ -169,7 +183,8 @@
     "runtime_min": 144,
     "budget_usd": 209000000,
     "revenue_usd": 962700000,
-    "rating": 7.4
+    "rating": 7.4,
+    "poster": "images/the-hobbit-the-battle-of-the-five-armies.webp"
   },
   {
     "movie_id": 18,
@@ -179,7 +194,8 @@
     "runtime_min": 123,
     "budget_usd": 125000000,
     "revenue_usd": 546400000,
-    "rating": 6.1
+    "rating": 6.1,
+    "poster": "images/mission-impossible-2.webp"
   },
   {
     "movie_id": 19,
@@ -189,7 +205,8 @@
     "runtime_min": 105,
     "budget_usd": 15000000,
     "revenue_usd": 316000000,
-    "rating": 7.4
+    "rating": 7.4,
+    "poster": "images/beverly-hills-cop.webp"
   },
   {
     "movie_id": 20,
@@ -199,6 +216,7 @@
     "runtime_min": 152,
     "budget_usd": 317000000,
     "revenue_usd": 1334000000,
-    "rating": 6.8
+    "rating": 6.8,
+    "poster": "images/star-wars-the-last-jedi.webp"
   }
 ]

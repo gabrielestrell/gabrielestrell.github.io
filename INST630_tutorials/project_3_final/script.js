@@ -28,7 +28,7 @@ function addMovieSlide(movie) {
     slide.className = "slide movie-slide";
 
     const poster = movie.poster
-        ? `<img class="poster" src="${movie.poster}" alt="Poster for ${movie.title}">`
+        ? `<img class="poster" src="${movie.poster}" alt="Poster for ${movie.title}" loading="lazy">`
         : `<div class="poster poster-placeholder" aria-hidden="true">Poster coming soon</div>`;
 
     slide.innerHTML = `
