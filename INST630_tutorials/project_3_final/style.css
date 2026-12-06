@@ -40,8 +40,8 @@ p {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    max-width: 1200px;
+    gap: 1.5rem;
+    max-width: none;
     min-height: 100vh;
     margin: 0 auto;
     padding: 2rem 1rem;
@@ -56,7 +56,7 @@ p {
     display: none;
     text-align: center;
     padding: 3rem;
-    min-height: 60vh;
+    min-height: 70vh;
     background: var(--panel);
     border: 3px solid rgba(232, 182, 76, 0.75);
     border-radius: 12px;
