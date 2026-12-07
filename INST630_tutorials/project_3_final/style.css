@@ -181,6 +181,17 @@ p {
     color: var(--text);
 }
 
+.chart-slide.active {
+    justify-content: flex-start;
+}
+
+.chart-wrap {
+    position: relative;
+    width: 100%;
+    height: 50vh;
+    margin-top: 1rem;
+}
+
 @media (max-width: 600px) {
     h1 {
         font-size: 2rem;
@@ -224,6 +235,10 @@ p {
 
     .info dd {
         font-size: 1.1rem;
+    }
+
+    .chart-wrap {
+        height: 40vh;
     }
 }
 

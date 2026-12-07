@@ -54,12 +54,33 @@
                 <p>Write your paragraph about the website and the data here.</p>
             </section>
 
+            <!-- Slide 3: all 5,000 movies -->
+<section class="slide chart-slide">
+    <h2>5,000 Movies: Revenue by Year</h2>
+    <p>Synthetic dataset. Each dot is one movie.</p>
+    <div class="chart-wrap">
+        <canvas id="chart-all" role="img"
+            aria-label="Scatter chart of revenue in US dollars by release year for 5,000 synthetic movies"></canvas>
+    </div>
+</section>
+
+<!-- Slide 4: the 20 featured movies -->
+<section class="slide chart-slide">
+    <h2>The 20 Blockbusters: Revenue by Year</h2>
+    <p>Each dot is one of the movies in this project. Hover over a dot for details.</p>
+    <div class="chart-wrap">
+        <canvas id="chart-featured" role="img"
+            aria-label="Scatter chart of revenue in US dollars by release year for the 20 featured blockbuster movies"></canvas>
+    </div>
+</section>
+
             <!-- Movie slides get added here by script.js -->
         </div>
 
         <button id="next" aria-label="Next slide">&#10095;</button>
     </main>
 
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
