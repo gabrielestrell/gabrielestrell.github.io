@@ -31,7 +31,7 @@
     <circle class="reel-hub" cx="50" cy="50" r="8"/>
 </svg>
                 <header>
-                    <h1>Blockbuster Movies</h1>
+                    <h1>How Blockbuster Movies Changed Over the Years</h1>
                     <p>Gabriel Estrella</p>
                     <p>INST630</p>
                 </header>
@@ -49,9 +49,40 @@
             </section>
 
             <!-- Slide 2: about -->
-            <section class="slide">
-                <h2>About this project</h2>
-                <p>Write your paragraph about the website and the data here.</p>
+            <section class="slide about-slide">
+                <svg class="reel" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle class="reel-body" cx="50" cy="50" r="46"/>
+                    <circle class="reel-hole" cx="50" cy="22" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="36" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="50" cy="78" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="36" r="9"/>
+                    <circle class="reel-hub" cx="50" cy="50" r="8"/>
+                </svg>
+
+                <div class="about-content">
+                    <div class="about-block">
+                        <h2>The Original Blockbuster Dataset</h2>
+                        <p>The original dataset contains 5,000 objects of synthetic data, made up of both blockbuster and non-blockbuster movies. After filtering, there were a total of 673 synthetic blockbusters, which was a lot to work with.</p>
+                    </div>
+
+                    <div class="about-block">
+                        <h2>The Current 20 Blockbuster Dataset</h2>
+                        <p>To make the data more manageable, I shortened it to include only 20 blockbusters. I kept the most relevant variables from the original dataset, and tried to match each one as closely as I could to a real movie.</p>
+                    </div>
+                </div>
+
+                <svg class="reel" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle class="reel-body" cx="50" cy="50" r="46"/>
+                    <circle class="reel-hole" cx="50" cy="22" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="36" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="50" cy="78" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="36" r="9"/>
+                    <circle class="reel-hub" cx="50" cy="50" r="8"/>
+                </svg>
             </section>
 
             <!-- Slide 3: all 5,000 movies -->
@@ -62,17 +93,96 @@
         <canvas id="chart-all" role="img"
             aria-label="Scatter chart of revenue in US dollars by release year for 5,000 synthetic movies"></canvas>
     </div>
+    <p class="chart-caption">This chart shows all 5,000 movies and their release year and box office revenue.</p>
 </section>
 
 <!-- Slide 4: the 20 featured movies -->
 <section class="slide chart-slide">
-    <h2>The 20 Blockbusters: Revenue by Year</h2>
-    <p>Each dot is one of the movies in this project. Hover over a dot for details.</p>
+    <h2>20 Blockbusters: Revenue by Year</h2>
+    <p>Each dot is one of the movies in the smaller dataset. Hover over a dot for details.</p>
     <div class="chart-wrap">
         <canvas id="chart-featured" role="img"
             aria-label="Scatter chart of revenue in US dollars by release year for the 20 featured blockbuster movies"></canvas>
     </div>
+    <p class="chart-caption">We have a more manageable 20 blockbusters, we can clearly see their release year and revenue.</p>
 </section>
+
+<!-- Slide 5: genres in all 5,000 movies -->
+<section class="slide chart-slide">
+    <h2>5,000 Movies: Number of Movies per Genre</h2>
+    <p>Synthetic dataset. Each bar counts the movies in one genre.</p>
+    <div class="chart-wrap">
+        <canvas id="chart-genres-all" role="img"
+            aria-label="Bar chart of the number of movies in each of the 10 genres in the 5,000 synthetic movies"></canvas>
+    </div>
+    <p class="chart-caption">This chart shows all the genres in the 5,000 movie dataset and how many are in each.</p>
+</section>
+
+<!-- Slide 6: genres in the 20 featured movies -->
+<section class="slide chart-slide">
+    <h2>20 Blockbusters: Number of Movies per Genre</h2>
+    <p>Each bar counts the featured movies in one genre.</p>
+    <div class="chart-wrap">
+        <canvas id="chart-genres-featured" role="img"
+            aria-label="Bar chart of the number of movies in each of the 7 genres among the 20 featured blockbusters"></canvas>
+    </div>
+    <p class="chart-caption">Our new blockbuster movie dataset is now smaller but easier to break down and analyze.</p>
+</section>
+
+            <!-- Transition slide: leads into the movie slides -->
+            <section class="slide about-slide intro-slide">
+                <svg class="reel" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle class="reel-body" cx="50" cy="50" r="46"/>
+                    <circle class="reel-hole" cx="50" cy="22" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="36" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="50" cy="78" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="36" r="9"/>
+                    <circle class="reel-hub" cx="50" cy="50" r="8"/>
+                </svg>
+
+                <div class="about-content">
+                    <p>So, let's take a look at our 20 blockbusters, starting from the 1980s with <span class="movie-name">Raiders of the Lost Ark</span> and ending at the 2010s with <span class="movie-name">Star Wars: The Last Jedi.</span></p>
+                </div>
+
+                <svg class="reel" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle class="reel-body" cx="50" cy="50" r="46"/>
+                    <circle class="reel-hole" cx="50" cy="22" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="36" r="9"/>
+                    <circle class="reel-hole" cx="74" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="50" cy="78" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="64" r="9"/>
+                    <circle class="reel-hole" cx="26" cy="36" r="9"/>
+                    <circle class="reel-hub" cx="50" cy="50" r="8"/>
+                </svg>
+            </section>
+
+            <!-- Explorer slide: script.js moves this to the end of the carousel -->
+            <section class="slide explorer-slide" id="explorer-slide">
+                <h2>Explore the Blockbusters</h2>
+                <p class="explorer-intro">Let's explore the blockbusters by finding the highest and lowest value within each category.</p>
+
+                <div class="explorer-controls">
+                    <div class="control-group">
+                        <label for="explorer-category">Category</label>
+                        <select id="explorer-category">
+                            <option value="" selected disabled>Choose a category</option>
+                            <option value="rating">Rating</option>
+                            <option value="runtime_min">Runtime</option>
+                            <option value="budget_usd">Budget</option>
+                            <option value="revenue_usd">Revenue</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group" role="radiogroup" aria-label="Highest or lowest">
+                        <label><input type="radio" name="explorer-direction" value="highest"> Highest</label>
+                        <label><input type="radio" name="explorer-direction" value="lowest"> Lowest</label>
+                    </div>
+                </div>
+
+                <div id="explorer-result"></div>
+            </section>
 
             <!-- Movie slides get added here by script.js -->
         </div>
@@ -84,3 +194,5 @@
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--Since the 1980s, the modern blockbusters emerged to dominate the movie market. We can see as time passed to the modern day that a blockbuster's runtime, budget, and revenue increased, while factors like genre and rating don't always influence a blockbuster's performance.-->
