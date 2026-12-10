@@ -8,7 +8,8 @@
     "budget_usd": 20000000,
     "revenue_usd": 389900000,
     "rating": 8.4,
-    "poster": "images/raiders-of-the-lost-ark.webp"
+    "poster": "images/raiders-of-the-lost-ark.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark"
   },
   {
     "movie_id": 2,
@@ -19,7 +20,8 @@
     "budget_usd": 19000000,
     "revenue_usd": 391800000,
     "rating": 8.5,
-    "poster": "images/back-to-the-future.webp"
+    "poster": "images/back-to-the-future.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Back_to_the_Future"
   },
   {
     "movie_id": 3,
@@ -30,7 +32,8 @@
     "budget_usd": 220000000,
     "revenue_usd": 1520000000,
     "rating": 8.0,
-    "poster": "images/the-avengers.webp"
+    "poster": "images/the-avengers.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)"
   },
   {
     "movie_id": 4,
@@ -41,7 +44,8 @@
     "budget_usd": 140000000,
     "revenue_usd": 553700000,
     "rating": 6.7,
-    "poster": "images/armageddon.webp"
+    "poster": "images/armageddon.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Armageddon_(1998_film)"
   },
   {
     "movie_id": 5,
@@ -52,7 +56,8 @@
     "budget_usd": 94000000,
     "revenue_usd": 945100000,
     "rating": 8.8,
-    "poster": "images/the-lord-of-the-rings-the-two-towers.webp"
+    "poster": "images/the-lord-of-the-rings-the-two-towers.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
   },
   {
     "movie_id": 6,
@@ -63,7 +68,8 @@
     "budget_usd": 210000000,
     "revenue_usd": 1105000000,
     "rating": 5.6,
-    "poster": "images/transformers-age-of-extinction.webp"
+    "poster": "images/transformers-age-of-extinction.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Transformers:_Age_of_Extinction"
   },
   {
     "movie_id": 7,
@@ -74,7 +80,8 @@
     "budget_usd": 25000000,
     "revenue_usd": 354800000,
     "rating": 8.0,
-    "poster": "images/rain-man.webp"
+    "poster": "images/rain-man.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rain_Man"
   },
   {
     "movie_id": 8,
@@ -85,7 +92,8 @@
     "budget_usd": 200000000,
     "revenue_usd": 2264000000,
     "rating": 8.0,
-    "poster": "images/titanic.webp"
+    "poster": "images/titanic.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
   },
   {
     "movie_id": 9,
@@ -96,7 +104,8 @@
     "budget_usd": 40000000,
     "revenue_usd": 672800000,
     "rating": 8.2,
-    "poster": "images/the-sixth-sense.webp"
+    "poster": "images/the-sixth-sense.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Sixth_Sense"
   },
   {
     "movie_id": 10,
@@ -107,7 +116,8 @@
     "budget_usd": 90000000,
     "revenue_usd": 366000000,
     "rating": 7.6,
-    "poster": "images/die-hard-with-a-vengeance.webp"
+    "poster": "images/die-hard-with-a-vengeance.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Die_Hard_with_a_Vengeance"
   },
   {
     "movie_id": 11,
@@ -118,7 +128,8 @@
     "budget_usd": 250000000,
     "revenue_usd": 1155000000,
     "rating": 7.8,
-    "poster": "images/captain-america-civil-war.webp"
+    "poster": "images/captain-america-civil-war.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
   },
   {
     "movie_id": 12,
@@ -129,7 +140,8 @@
     "budget_usd": 225000000,
     "revenue_usd": 1066000000,
     "rating": 7.4,
-    "poster": "images/pirates-of-the-caribbean-dead-mans-chest.webp"
+    "poster": "images/pirates-of-the-caribbean-dead-mans-chest.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Man%27s_Chest"
   },
   {
     "movie_id": 13,
@@ -140,7 +152,8 @@
     "budget_usd": 32500000,
     "revenue_usd": 252600000,
     "rating": 8.3,
-    "poster": "images/return-of-the-jedi.webp"
+    "poster": "images/return-of-the-jedi.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Return_of_the_Jedi"
   },
   {
     "movie_id": 14,
@@ -151,7 +164,8 @@
     "budget_usd": 125000000,
     "revenue_usd": 760000000,
     "rating": 6.7,
-    "poster": "images/the-da-vinci-code.webp"
+    "poster": "images/the-da-vinci-code.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
   },
   {
     "movie_id": 15,
@@ -162,7 +176,8 @@
     "budget_usd": 75000000,
     "revenue_usd": 817400000,
     "rating": 7.0,
-    "poster": "images/independence-day.webp"
+    "poster": "images/independence-day.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Independence_Day_(1996_film)"
   },
   {
     "movie_id": 16,
@@ -173,7 +188,8 @@
     "budget_usd": 8000000,
     "revenue_usd": 108000000,
     "rating": 7.4,
-    "poster": "images/terms-of-endearment.webp"
+    "poster": "images/terms-of-endearment.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Terms_of_Endearment"
   },
   {
     "movie_id": 17,
@@ -184,7 +200,8 @@
     "budget_usd": 209000000,
     "revenue_usd": 962700000,
     "rating": 7.4,
-    "poster": "images/the-hobbit-the-battle-of-the-five-armies.webp"
+    "poster": "images/the-hobbit-the-battle-of-the-five-armies.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Hobbit:_The_Battle_of_the_Five_Armies"
   },
   {
     "movie_id": 18,
@@ -195,7 +212,8 @@
     "budget_usd": 125000000,
     "revenue_usd": 546400000,
     "rating": 6.1,
-    "poster": "images/mission-impossible-2.webp"
+    "poster": "images/mission-impossible-2.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mission:_Impossible_2"
   },
   {
     "movie_id": 19,
@@ -206,7 +224,8 @@
     "budget_usd": 15000000,
     "revenue_usd": 316000000,
     "rating": 7.4,
-    "poster": "images/beverly-hills-cop.webp"
+    "poster": "images/beverly-hills-cop.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Beverly_Hills_Cop"
   },
   {
     "movie_id": 20,
@@ -217,6 +236,7 @@
     "budget_usd": 317000000,
     "revenue_usd": 1334000000,
     "rating": 6.8,
-    "poster": "images/star-wars-the-last-jedi.webp"
+    "poster": "images/star-wars-the-last-jedi.webp",
+    "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi"
   }
 ]

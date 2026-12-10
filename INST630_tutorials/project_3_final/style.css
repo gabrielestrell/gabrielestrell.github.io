@@ -225,6 +225,11 @@ p {
     font-weight: bold;
 }
 
+.movie-name-inline {
+    color: var(--gold);
+    font-weight: bold;
+}
+
 .about-slide.active {
     flex-direction: row;
     align-items: center;
@@ -412,6 +417,41 @@ p {
 
 .trend-wrap {
     height: 55vh;
+}
+
+.closing-slide p {
+    max-width: 50ch;
+    margin: 1rem auto 0;
+    font-size: 1.5rem;
+    line-height: 1.7;
+    color: var(--text);
+}
+
+.title-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba(232, 182, 76, 0.5);
+    text-underline-offset: 0.25em;
+    transition: text-decoration-color 0.2s;
+}
+
+.title-link:hover {
+    text-decoration-color: var(--gold);
+}
+
+.title-link:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.end-slide h2 {
+    font-size: 4rem;
+    margin: 0;
+}
+
+.end-slide .reel {
+    animation: none;
 }
 
 @media (max-width: 600px) {

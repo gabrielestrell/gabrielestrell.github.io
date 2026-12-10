@@ -137,6 +137,8 @@ async function loadMovies() {
         slidesContainer.appendChild(document.getElementById("genre-explorer-slide"));
         slidesContainer.appendChild(document.getElementById("explorer-slide"));
         slidesContainer.appendChild(document.getElementById("trend-slide"));
+        slidesContainer.appendChild(document.getElementById("closing-slide"));
+        slidesContainer.appendChild(document.getElementById("end-slide"));
         makeGenreBar("chart-genres-featured", movies, "#e8b64c");
         showExtreme();
     } catch (error) {
@@ -175,7 +177,10 @@ function addMovieSlide(movie) {
     const slide = document.createElement("section");
     slide.className = "slide movie-slide";
     slide.innerHTML = `
-        <h2>${movie.title}</h2>
+        <h2>
+            <a class="title-link" href="${movie.wikipedia}" target="_blank" rel="noopener noreferrer"
+               aria-label="${movie.title} on Wikipedia (opens in a new tab)">${movie.title}</a>
+        </h2>
         <div class="movie-body">
             ${posterHTML(movie)}
             ${infoHTML(movie)}
@@ -336,7 +341,7 @@ function showTrend() {
             data: {
                 datasets: [{
                     data: points,
-                    showLine: true,
+                    showLine: false,
                     borderColor: "#e8b64c",
                     borderWidth: 2,
                     backgroundColor: "#e8b64c",
