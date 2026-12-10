@@ -111,7 +111,6 @@ async function buildAllMoviesChart() {
 
         makeScatter("chart-all", points, "rgba(232, 182, 76, 0.35)", 2,
             ctx => `${ctx.raw.x}: $${ctx.raw.y.toLocaleString()}`, true);
-        makeGenreBar("chart-genres-all", all, "rgba(232, 182, 76, 0.6)");
     } catch (error) {
         console.error(error);
     }
@@ -130,10 +129,15 @@ async function loadMovies() {
         }));
         makeScatter("chart-featured", featuredPoints, "#e8b64c", 6,
             ctx => `${ctx.raw.title} (${ctx.raw.x}): $${ctx.raw.y.toLocaleString()}`, false);
-        makeGenreBar("chart-genres-featured", movies, "#e8b64c");
         featuredMovies = movies;
+        buildGenreExplorer();
         movies.forEach(addMovieSlide);
+        slidesContainer.appendChild(document.getElementById("explore-intro-slide"));
+        slidesContainer.appendChild(document.getElementById("genres-featured-slide"));
+        slidesContainer.appendChild(document.getElementById("genre-explorer-slide"));
         slidesContainer.appendChild(document.getElementById("explorer-slide"));
+        slidesContainer.appendChild(document.getElementById("trend-slide"));
+        makeGenreBar("chart-genres-featured", movies, "#e8b64c");
         showExtreme();
     } catch (error) {
         console.error(error);
@@ -254,6 +258,128 @@ function showExtreme() {
     `;
 }
 
+function buildGenreExplorer() {
+    const select = document.getElementById("genre-select");
+    const genres = [...new Set(featuredMovies.map(m => m.genre))].sort();
+
+    genres.forEach(genre => {
+        const option = document.createElement("option");
+        option.value = genre;
+        option.textContent = genre;
+        select.appendChild(option);
+    });
+
+    select.addEventListener("change", showGenre);
+}
+
+function genreCardHTML(movie) {
+    return `
+        <div class="rank-card">
+            ${posterHTML(movie)}
+            <div class="rank-text">
+                <h3>${movie.title} (${movie.year})</h3>
+            </div>
+            <p class="rank-value">Genre: ${movie.genre}</p>
+        </div>
+    `;
+}
+
+function showGenre() {
+    const genre = document.getElementById("genre-select").value;
+    const resultBox = document.getElementById("genre-result");
+
+    if (!genre) {
+        resultBox.innerHTML = "";
+        return;
+    }
+
+    const matches = featuredMovies.filter(m => m.genre === genre);
+    const layout = matches.length > 4 ? "genre-grid two-columns" : "genre-grid";
+    resultBox.innerHTML = `<div class="${layout}">${matches.map(genreCardHTML).join("")}</div>`;
+}
+
+let trendChart = null;
+let trendKey = "";
+
+const trendAxisTitle = {
+    rating: "Rating (out of 10)",
+    runtime_min: "Runtime (minutes)",
+    budget_usd: "Budget (USD)",
+    revenue_usd: "Revenue (USD)"
+};
+
+function trendTick(key, value) {
+    if (key === "budget_usd" || key === "revenue_usd") return formatMoney(value);
+    if (key === "runtime_min") return value + " min";
+    return value;
+}
+
+function showTrend() {
+    const key = document.getElementById("trend-category").value;
+    if (!key) return;
+
+    trendKey = key;
+    const info = metricInfo[key];
+    const isMoney = key === "budget_usd" || key === "revenue_usd";
+    const points = featuredMovies.map(m => ({ x: m.year, y: m[key], title: m.title }));
+    const canvas = document.getElementById("chart-trend");
+
+    document.getElementById("trend-wrap").hidden = false;
+    canvas.setAttribute("aria-label",
+        `Scatter chart of ${info.label} by release year for the ${points.length} featured blockbusters`);
+
+    if (!trendChart) {
+        const years = points.map(p => p.x);
+
+        trendChart = new Chart(canvas, {
+            type: "scatter",
+            data: {
+                datasets: [{
+                    data: points,
+                    showLine: true,
+                    borderColor: "#e8b64c",
+                    borderWidth: 2,
+                    backgroundColor: "#e8b64c",
+                    pointRadius: 6,
+                    pointHoverRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            label: ctx => `${ctx.raw.title} (${ctx.raw.x}): ${metricInfo[trendKey].format(ctx.raw.y)}`
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        min: Math.min(...years) - 1,
+                        max: Math.max(...years) + 1,
+                        title: { display: true, text: "Release year" },
+                        ticks: { callback: value => String(value) },
+                        grid: { color: "rgba(255, 255, 255, 0.08)" }
+                    },
+                    y: {
+                        beginAtZero: isMoney,
+                        title: { display: true, text: trendAxisTitle[key] },
+                        ticks: { callback: value => trendTick(trendKey, value) },
+                        grid: { color: "rgba(255, 255, 255, 0.08)" }
+                    }
+                }
+            }
+        });
+    }
+
+    trendChart.data.datasets[0].data = points;
+    trendChart.options.scales.y.beginAtZero = isMoney;
+    trendChart.options.scales.y.title.text = trendAxisTitle[key];
+    trendChart.update();
+}
+
 function showSlide(index) {
     slides[current].classList.remove("active");
     current = (index + slides.length) % slides.length;
@@ -266,6 +392,7 @@ nextBtn.addEventListener("click", () => showSlide(current + 1));
 document.getElementById("explorer-category").addEventListener("change", showExtreme);
 document.querySelectorAll('input[name="explorer-direction"]').forEach(radio =>
     radio.addEventListener("change", showExtreme));
+document.getElementById("trend-category").addEventListener("change", showTrend);
 
 loadMovies();
 buildAllMoviesChart();

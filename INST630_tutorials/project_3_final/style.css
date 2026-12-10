@@ -378,6 +378,42 @@ p {
     color: var(--text);
 }
 
+#genre-result {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.genre-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 0.75rem 1rem;
+}
+
+.genre-grid.two-columns {
+    grid-template-columns: 1fr 1fr;
+    max-width: 1040px;
+}
+
+.genre-grid .rank-card {
+    margin-bottom: 0;
+}
+
+.genre-grid .rank-text {
+    flex: 1 1 0;
+}
+
+.trend-intro {
+    max-width: 50ch;
+    font-size: 1.4rem;
+}
+
+.trend-wrap {
+    height: 55vh;
+}
+
 @media (max-width: 600px) {
     h1 {
         font-size: 2rem;
@@ -474,6 +510,18 @@ p {
 
     .chart-caption {
         font-size: 1rem;
+    }
+
+    .genre-grid.two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .trend-intro {
+        font-size: 1.15rem;
+    }
+
+    .trend-wrap {
+        height: 45vh;
     }
 }
 
